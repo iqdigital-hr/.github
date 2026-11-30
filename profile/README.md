@@ -77,14 +77,16 @@ iq@digital:~$ cat operating-model.txt
 
 ## ▍In the lab
 
-Products we build on the same stack we ship for clients.
+Products and platforms we build and run on the same stack we ship for clients.
 
 | | Product | What it is |
 |---|---|---|
 | 🦷 | [**Faurenis**](https://dinomacek.com/work/faurenis) | An AI-native clinical operating system for dentistry: clinical copilot, ambient scribe, voice periodontal charting and imaging intelligence, PMS-neutral by design. |
-| 🤖 | [**IQAds.io**](https://dinomacek.com/work/iqads) | A multi-agent growth operating system that orchestrates content, paid media, social, SEO, analytics and CRM around goals instead of tools. |
-
-<sub>Both in active development.</sub>
+| 🏥 | [**Bolnice.hr**](https://iqdigital.agency/case-studies/bolnice-hr) | An AI-powered healthcare platform connecting patients, clinics, doctors, booking and care: infrastructure for private healthcare, not another directory. |
+| 🤖 | [**iqads.io**](https://iqdigital.agency/case-studies/iqads) | A multi-agent growth operating system that orchestrates content, paid media, social, SEO, analytics and CRM around goals instead of tools. |
+| 🛒 | [**RetailShelf Media**](https://retailshelfmedia.com) | ShelfOS, the operating system for the retail shelf edge: certified LED shelf displays running a sellable retail media network and ERP-synced, Omnibus-compliant pricing with proof of every play. EU-hosted. |
+| ✈️ | [**ITC Travel CRM**](https://iqdigital.agency/case-studies/itctravel) | CRM and booking operations for ITC Travel's international travel business, built on the fast flight-and-stay search we engineered for them. |
+| 🩺 | [**Primamed CRM**](https://iqdigital.agency/case-studies/primamed) | Patient CRM for Primamed, a Croatian specialist hospital: secure patient intake, booking and data management. |
 
 <br>
 
